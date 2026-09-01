@@ -1,0 +1,730 @@
+<!doctype html>
+<html class="light" lang="es">
+    <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Proyectos - Portafolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    
+    <!-- Preconnect para mejorar la velocidad de carga de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Único bloque limpio con los iconos y las fuentes que usas -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@300&family=Literata:wght@400;500;600&family=Work+Sans:wght@600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body
+    class="text-on-background font-body-md antialiased min-h-screen flex flex-col relative"
+  >
+    <!-- Decorative Botanical Elements -->
+    <img
+      alt=""
+      class="absolute top-32 right-[-20px] w-48 opacity-15 pointer-events-none -rotate-12 z-0"
+      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn04gAby0cJPUmeNylqomZ3DWoLSEK7j4UX2P93tSGc-hG4ZFOPcDxzAdPUYmy7IjDoM2zMVTFzAfpjTGRifLuAjWn7Ftm6v8Ij8e_sU6E6voiUuQf2bwVnjPBqp8AiIVQgWg6qrQg6Rc5g15b7chrAW4uVgfSBfyHWXiJStu9jelUz8URnJmYRYzuhWf16kSv6V2Ey3iLCS2EUbiMpcQnD6R2B0nmkf3YuA1RfP2WS4dRJAqwXFB_daYCeZe5p_esIQ"
+    />
+    <img
+      alt=""
+      class="absolute top-1/4 -left-12 w-64 opacity-15 pointer-events-none rotate-12 z-0"
+      src="https://lh3.googleusercontent.com/aida-public/AB6AXuCL0hp1TZcl9iZIc6_3iosGy-0voRuPRQVzuqAdHIq-uV9-aaLzayxxGVmVr_Qt89IVCvjmCXMmDYr27yke8cCDTU7m2QNlc9-TaFLgGyb_OGKZJOU_PfD0UpNv_PJgixR5gl4INY88fzYKl8w-SHPa5GGI4OmlXSK8GjuZuIcCgBY485BQ8HJaWd8-rKy5EZ85OQfpACAfQOus6TRlusUWUbCtMbekFpq42gEUCoQ2Un5478zhoLB8vTAW5O6nA8-EWA"
+    />
+    <img
+      alt=""
+      class="absolute bottom-[30%] right-10 w-40 opacity-15 pointer-events-none rotate-[15deg] z-0"
+      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWmKFmSXm30fQYtnaWhRlzSijXhyN-5qWIrOavV2Sx0TznNZjwMbU-C3BuNGP6EG10NdkKtzis-JJcU67mtJlCnj5pRDJnYWHo5DJOx0RC9RkjbATHV7Qi0MjkTCTSK2_TlruTMhsd322trE3CELT66TB1Wsc6N1KQmYG-2pp1z51EdPFu4SsD4n644u7fTVJVlAJXxdiLnX-FZRRavOq4Wdud0Kvc2drwF-Z4FazcRp52ZeMLTE6gF6aoNeTp-npCUA"
+    />
+    <img
+      alt=""
+      class="absolute bottom-32 -left-10 w-56 opacity-15 pointer-events-none -rotate-[20deg] z-0"
+      src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgbuqw5kAWnWU1Mztgx6UjuoxLwNtnuSp2bn-wAbTXKRmUPRdJrbyHuFoSoO9z9K_U6gAWkTD-POPuV-tYVnnNOK0ogfTCeGRUck-aOheAr9WLiKWv1UHehr_lPOyjZcvxMN3me1p7qnEOu4Patz4YiYV5fZ_fNs0hlnbTx6zm7Uo0khTe4BOGrYdF5tTAdgqbZAqNDHfLmsrvtYkl9Z9UVn_mn-JjI0a9QM15Eczo0h4odY5Aq3R-MijGN5DRA0zM-w"
+    />
+    <!-- Floating Decorative Stars Background -->
+    <div
+      class="fixed inset-0 pointer-events-none overflow-hidden z-0 opacity-20"
+    >
+      <span
+        class="material-symbols-outlined absolute top-32 left-10 text-nazz-gold"
+        style="font-variation-settings: &quot;FILL&quot; 1"
+        >star</span
+      >
+      <span
+        class="material-symbols-outlined absolute top-1/4 right-20 text-nazz-brown"
+        style="font-variation-settings: &quot;FILL&quot; 1"
+        >star</span
+      >
+      <span
+        class="material-symbols-outlined absolute top-1/2 left-20 text-tertiary"
+        style="font-variation-settings: &quot;FILL&quot; 1"
+        >star</span
+      >
+      <span
+        class="material-symbols-outlined absolute bottom-1/4 right-10 text-nazz-gold"
+        style="font-variation-settings: &quot;FILL&quot; 1"
+        >star</span
+      >
+    </div>
+    <!-- TopAppBar (Shared Component) -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-[#fbf2e7]/90 backdrop-blur-md flex justify-between items-center px-margin-mobile md:px-margin-desktop py-0 mx-auto border-b border-[#e2d7ac]"
+    >
+      <div class="flex items-center">
+        <img
+          alt="EL PORTAFOLIO"
+          class="h-12 md:h-20 w-auto object-contain my-1"
+          src="nazz.png"
+        />
+      </div>
+      <nav class="flex gap-4 md:gap-6">
+        <a
+          class="text-[#51311c] font-label-caps text-label-caps hover:text-[#ac8303] transition-colors hover:bg-[#e2d7ac]/30 transition-all duration-300 px-2 py-1 rounded"
+          href="index.html"
+          >Inicio</a
+        >
+        <a
+          class="text-[#51311c] font-label-caps text-label-caps hover:text-[#ac8303] transition-colors hover:bg-[#e2d7ac]/30 transition-all duration-300 px-2 py-1 rounded"
+          href="sobremi.html"
+          >Sobre mí</a
+        >
+        <a
+          class="text-[#ac8303] font-bold border-b-2 border-[#ac8303] pb-1 font-label-caps text-label-caps hover:bg-[#e2d7ac]/30 hover:text-[#51311c] transition-all duration-300"
+          href="proyectos.html"
+          >Proyectos</a
+        >
+        <a
+          class="text-[#51311c] font-label-caps text-label-caps hover:text-[#ac8303] transition-colors hover:bg-[#e2d7ac]/30 transition-all duration-300 px-2 py-1 rounded"
+          href="contacto.html"
+          >Contacto</a
+        >
+      </nav>
+    </header>
+<!-- Main Content Canvas -->
+    <main
+      class="flex-grow pt-[100px] pb-stack-lg px-margin-mobile md:px-margin-desktop max-w-[1200px] mx-auto w-full relative z-10"
+    >
+      <!-- Scrapbook Decorative Elements -->
+      <img
+        alt=""
+        class="absolute top-40 right-4 w-32 opacity-30 pointer-events-none rotate-12 z-0 drop-shadow-md"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFNHarFD5sFDKN5PtbbEB4dXDw1lZb0e-nlmDCy4O-8vNczvRZHRcjNhHbEVFyH0E1zOdZlt4kmOFAdgH1MuA2FoUo4eZoNJJtsgRQO0EB-9-ipfSBHx0t7-eXGPW4Wh4rtL1_Gt5UcPkXxFZCA-2SHcL5IQiND3cKPteDBXoW42hQAwi-BLIk455Gh3gWGUiZSvDfSFzH9kOMihJ-n4wspiFaZPe15AwydeBYTL9AWrOv8_nWtYpp8VPtQAUJ1yig4w"
+      />
+      <img
+        alt=""
+        class="absolute top-[40%] -left-12 w-24 opacity-30 pointer-events-none -rotate-12 z-0 drop-shadow-md"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOyDeElDKRcHs75mfATGpLUByQHGmJ0abSI9iq_ZGbBqQLzF7-MShFbxqVEvgPDIwok97a33Fa09bIisn8gk_Q6vrttmbpnEm7sglc6Y96eh5C2KvRNyKdWrDI1hFWl0o09IzwTIymNNi5hAWmYyWyP5J1GsCnX6_oDF3UfBWz5kTobcvZPf9MKKtCUkkEJVGGDqOuLvL0pxAmn1fR5V1shy4-5wIbatf0EdZ3OWSa5_wJjiO3uPe6zMIhWhJgN63gdQ"
+      />
+
+<!-- Page Header & Filters -->
+      <section class="mb-stack-lg relative z-10 text-center">
+        <h1
+          class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-nazz-gold mb-12 relative inline-block px-16"
+        >
+          Mis Proyectos
+          <span
+            class="material-symbols-outlined absolute -right-2 top-1/2 -translate-y-1/2 text-nazz-brown text-3xl"
+            style="font-variation-settings: &quot;FILL&quot; 1"
+            >local_florist</span
+          >
+        </h1>
+
+        <!-- Filtros de Categorías: Distribución 3 arriba y 3 abajo exactos -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-8 gap-y-10 max-w-4xl mx-auto relative z-10 my-6 px-4 justify-items-center">
+          
+          <!-- Fila Superior (3 elementos) -->
+          <a href="#branding" class="group flex flex-col items-center transition-all duration-300 hover:-translate-y-2 focus:outline-none">
+            <div class="w-28 h-44 flex items-center justify-center transition-transform duration-300 group-hover:scale-110 drop-shadow-md">
+              <img src="llave-dorada.png" alt="Branding" class="w-full h-full object-contain">
+            </div>
+            <span class="mt-2 font-label-caps text-xs uppercase tracking-widest text-nazz-gold font-bold group-hover:opacity-80 transition-opacity">02. Branding</span>
+          </a>
+
+          <a href="#social-media" class="group flex flex-col items-center transition-all duration-300 hover:-translate-y-2 focus:outline-none">
+            <div class="w-28 h-44 flex items-center justify-center transition-transform duration-300 group-hover:scale-110 drop-shadow-md">
+              <img src="llave-marron.png" alt="Social Media" class="w-full h-full object-contain">
+            </div>
+            <span class="mt-2 font-label-caps text-xs uppercase tracking-widest text-nazz-brown font-bold group-hover:opacity-80 transition-opacity">03. Social Media</span>
+          </a>
+
+          <a href="#modelado-3d" class="group flex flex-col items-center transition-all duration-300 hover:-translate-y-2 focus:outline-none">
+            <div class="w-28 h-44 flex items-center justify-center transition-transform duration-300 group-hover:scale-110 drop-shadow-md">
+              <img src="llave-crema.png" alt="Modelado 3D" class="w-full h-full object-contain">
+            </div>
+            <span class="mt-2 font-label-caps text-xs uppercase tracking-widest text-[#807663] font-bold group-hover:opacity-80 transition-opacity">04. Modelado 3D</span>
+          </a>
+
+          <!-- Fila Inferior (3 elementos) -->
+          <a href="#sitios-web" class="group flex flex-col items-center transition-all duration-300 hover:-translate-y-2 focus:outline-none">
+            <div class="w-28 h-44 flex items-center justify-center transition-transform duration-300 group-hover:scale-110 drop-shadow-md">
+              <img src="llave-dorada.png" alt="Sitios Web" class="w-full h-full object-contain">
+            </div>
+            <span class="mt-2 font-label-caps text-xs uppercase tracking-widest text-nazz-gold font-bold group-hover:opacity-80 transition-opacity">05. Sitios Web</span>
+          </a>
+
+          <a href="#editorial" class="group flex flex-col items-center transition-all duration-300 hover:-translate-y-2 focus:outline-none">
+            <div class="w-28 h-44 flex items-center justify-center transition-transform duration-300 group-hover:scale-110 drop-shadow-md">
+              <img src="llave-marron.png" alt="Editorial" class="w-full h-full object-contain">
+            </div>
+            <span class="mt-2 font-label-caps text-xs uppercase tracking-widest text-nazz-brown font-bold group-hover:opacity-80 transition-opacity">06. Editorial</span>
+          </a>
+
+          <a href="#posters" class="group flex flex-col items-center transition-all duration-300 hover:-translate-y-2 focus:outline-none">
+            <div class="w-28 h-44 flex items-center justify-center transition-transform duration-300 group-hover:scale-110 drop-shadow-md">
+              <img src="llave-crema.png" alt="Posters" class="w-full h-full object-contain">
+            </div>
+            <span class="mt-2 font-label-caps text-xs uppercase tracking-widest text-[#807663] font-bold group-hover:opacity-80 transition-opacity">07. Posters</span>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- 02. BRANDING -->
+      <section id="branding" class="max-w-6xl mx-auto px-6 py-12 relative z-10 scroll-mt-28">
+        <div class="text-center mb-12">
+          <h3 class="font-bold text-3xl md:text-4xl text-nazz-brown tracking-wide">02. Branding</h3>
+          <div class="w-16 h-1 bg-nazz-gold mx-auto mt-3"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16 items-start">
+          <div class="flex flex-col space-y-10">
+            <div class="relative bg-white p-4 pb-6 shadow-xl border border-nazz-brown/10">
+              <div class="absolute -top-4 -left-4 bg-nazz-brown text-white text-[10px] font-label-caps px-3 py-1 shadow-md uppercase tracking-wider rotate-[-4deg] z-20">Branding 01</div>
+              <div class="w-full overflow-hidden bg-nazz-brown/5"><img src="oceanbaby1.png" alt="Ocean Baby" class="w-full h-auto object-cover"></div>
+              <div class="mt-4 text-center">
+                <h4 class="font-bold text-lg text-nazz-brown">Ocean Baby</h4>
+                <p class="text-xs text-neutral-600 font-label-caps mt-1">Identidad visual y papelería</p>
+              </div>
+            </div>
+
+            <div class="relative bg-white p-4 pb-6 shadow-xl border border-nazz-brown/10">
+              <div class="absolute -top-4 -right-4 bg-[#e2d7ac] text-nazz-brown text-[10px] font-label-caps px-3 py-1 shadow-md uppercase tracking-wider rotate-[4deg] z-20">Branding 02</div>
+              <div class="w-full overflow-hidden bg-nazz-brown/5"><img src="rena1.png" alt="Villa Arena" class="w-full h-auto object-cover"></div>
+              <div class="mt-4 text-center">
+                <h4 class="font-bold text-lg text-nazz-brown">Villa Arena</h4>
+                <p class="text-xs text-neutral-600 font-label-caps mt-1">Identidad Visual</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col space-y-10 md:mt-16">
+            <div class="relative bg-white p-4 pb-6 shadow-xl border border-nazz-brown/10">
+              <div class="absolute -top-4 -left-4 bg-nazz-gold text-white text-[10px] font-label-caps px-3 py-1 shadow-md uppercase tracking-wider rotate-[-3deg] z-20">Branding 03</div>
+              <div class="w-full overflow-hidden bg-nazz-brown/5"><img src="villaa1.png" alt="Villa Arena 2" class="w-full h-auto object-cover"></div>
+              <div class="mt-4 text-center">
+                <h4 class="font-bold text-lg text-nazz-brown">Villa Arena</h4>
+                <p class="text-xs text-neutral-600 font-label-caps mt-1">Identidad visual</p>
+              </div>
+            </div>
+
+            <div class="relative bg-white p-4 pb-6 shadow-xl border border-nazz-brown/10">
+              <div class="absolute -top-4 -right-4 bg-nazz-brown text-white text-[10px] font-label-caps px-3 py-1 shadow-md uppercase tracking-wider rotate-[3deg] z-20">Branding 04</div>
+              <div class="w-full overflow-hidden bg-nazz-brown/5"><img src="bowlss1.png" alt="Bowlss" class="w-full h-auto object-cover"></div>
+              <div class="mt-4 text-center">
+                <h4 class="font-bold text-lg text-nazz-brown">Bowlss</h4>
+                <p class="text-xs text-neutral-600 font-label-caps mt-1">Identidad de marca y sitio web</p>
+              </div>
+            </div>
+
+            <div class="relative bg-white p-4 pb-6 shadow-xl border border-nazz-brown/10">
+              <div class="absolute -top-4 -left-4 bg-nazz-gold text-white text-[10px] font-label-caps px-3 py-1 shadow-md uppercase tracking-wider rotate-[-3deg] z-20">Branding 05</div>
+              <div class="w-full overflow-hidden bg-nazz-brown/5"><img src="zaret1.png" alt="Zaret Deportes" class="w-full h-auto object-cover"></div>
+              <div class="mt-4 text-center">
+                <h4 class="font-bold text-lg text-nazz-brown">Zaret Deportes</h4>
+                <p class="text-xs text-neutral-600 font-label-caps mt-1">Identidad de marca</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. SOCIAL MEDIA (Con más espacio vertical y las 4 casillas extra para Historias de IG) -->
+      <section id="social-media" class="max-w-6xl mx-auto px-6 py-16 relative z-10 scroll-mt-28 border-t border-nazz-brown/10">
+        <div class="text-center mb-12">
+          <h3 class="font-bold text-3xl md:text-4xl text-nazz-brown tracking-wide">03. Social Media</h3>
+          <div class="w-16 h-1 bg-nazz-gold mx-auto mt-3"></div>
+          <p class="text-sm text-neutral-600 mt-2 font-label-caps">Feed grids, campañas y piezas para plataformas digitales</p>
+        </div>
+
+        <!-- Posts principales (cuadrados/horizontales) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-16">
+          <div class="bg-white p-4 pb-6 shadow-lg border border-nazz-brown/10 rotate-1">
+            <div class="w-full h-80 bg-neutral-100 overflow-hidden mb-3">
+              <img src="carrusel1.jpg" alt="Social Media 1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <h4 class="font-bold text-nazz-brown">Carrusel informativo</h4>
+            <p class="text-xs text-neutral-500">Grid system para Instagram</p>
+          </div>
+          <div class="bg-white p-4 pb-6 shadow-lg border border-nazz-brown/10 -rotate-1">
+            <div class="w-full h-80 bg-neutral-100 overflow-hidden mb-3">
+              <img src="agosto.jpg" alt="Social Media 2" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <h4 class="font-bold text-nazz-brown">Reels & Stories Templates</h4>
+            <p class="text-xs text-neutral-500">Diseño de posts para TikTok e Instagram</p>
+          </div>
+          <div class="bg-white p-4 pb-6 shadow-lg border border-nazz-brown/10 rotate-2 sm:col-span-2 md:col-span-1">
+            <div class="w-full h-80 bg-neutral-100 overflow-hidden mb-3">
+              <img src="anuncio3.jpg" alt="Social Media 3" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <h4 class="font-bold text-nazz-brown">Campaña expectativa</h4>
+            <p class="text-xs text-neutral-500">Anuncios interactivos</p>
+          </div>
+        </div>
+
+        <!-- 4 Casillas extra más largas para Historias de Instagram -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Historia 1 -->
+          <div class="bg-white p-4 pb-6 shadow-md border border-nazz-brown/10">
+            <div class="w-full h-[420px] bg-neutral-100 overflow-hidden mb-3">
+              <img src="historia4.jpg" alt="Historia 1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <h5 class="font-bold text-sm text-nazz-brown">Story Interactiva 01</h5>
+            <p class="text-[11px] text-neutral-500">Plantilla con stickers y llamados a la acción</p>
+          </div>
+          <!-- Historia 2 -->
+          <div class="bg-white p-4 pb-6 shadow-md border border-nazz-brown/10">
+            <div class="w-full h-[420px] bg-neutral-100 overflow-hidden mb-3">
+              <img src="historia1.jpg" alt="Historia 2" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <h5 class="font-bold text-sm text-nazz-brown">Story Promocional 02</h5>
+            <p class="text-[11px] text-neutral-500">Anuncio dinámico de lanzamientos</p>
+          </div>
+          <!-- Historia 3 -->
+          <div class="bg-white p-4 pb-6 shadow-md border border-nazz-brown/10">
+            <div class="w-full h-[420px] bg-neutral-100 overflow-hidden mb-3">
+              <img src="historia2.jpg" alt="Historia 3" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <h5 class="font-bold text-sm text-nazz-brown">Story Educativa 03</h5>
+            <p class="text-[11px] text-neutral-500">Secuencia de pasos o tips</p>
+          </div>
+          <!-- Historia 4 -->
+          <div class="bg-white p-4 pb-6 shadow-md border border-nazz-brown/10">
+            <div class="w-full h-[420px] bg-neutral-100 overflow-hidden mb-3">
+              <img src="historia3.jpg" alt="Historia 4" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+            </div>
+            <h5 class="font-bold text-sm text-nazz-brown">Story Evento 04</h5>
+            <p class="text-[11px] text-neutral-500">Cuenta regresiva y recordatorios</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04. MODELADO 3D (Adaptado para imágenes o videos) -->
+      <section id="modelado-3d" class="max-w-6xl mx-auto px-6 py-16 relative z-10 scroll-mt-28 border-t border-nazz-brown/10">
+        <div class="text-center mb-12">
+          <h3 class="font-bold text-3xl md:text-4xl text-nazz-brown tracking-wide">04. Modelado 3D</h3>
+          <div class="w-16 h-1 bg-nazz-gold mx-auto mt-3"></div>
+          <p class="text-sm text-neutral-600 mt-2 font-label-caps">Renders fotorrealistas y animación de personajes</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <!-- Si deseas subir un video, puedes cambiar la etiqueta <img> por <video src="tu-video.mp4" controls autoplay loop class="w-full h-full object-cover"></video> -->
+          <div class="bg-surface-container-lowest p-6 ornate-border-inner shadow-[8px_8px_0px_rgba(81,49,28,1)]">
+            <div class="w-full h-80 relative overflow-hidden ornate-border p-2 bg-surface border-nazz-brown mb-4">
+              <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 filter sepia-[0.2]" src="aranea.png" alt="Modelado 3D Aranea">
+            </div>
+            <h4 class="font-headline-md text-headline-md text-nazz-brown">Aranea</h4>
+            <p class="text-xs text-neutral-600 font-label-caps mt-1">Render personaje propio (Soporta video)</p>
+          </div>
+
+          <div class="bg-surface-container-lowest p-6 ornate-border-inner shadow-[8px_8px_0px_rgba(81,49,28,1)]">
+            <div class="w-full h-80 relative overflow-hidden ornate-border p-2 bg-surface border-nazz-brown mb-4">
+              <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 filter sepia-[0.2]" src="tv.PNG" alt="Modelado 3D Poses">
+            </div>
+            <h4 class="font-headline-md text-headline-md text-nazz-brown">Tv retro</h4>
+            <p class="text-xs text-neutral-600 font-label-caps mt-1">Diseño y render</p>
+          </div>
+
+          <div class="bg-surface-container-lowest p-6 ornate-border-inner shadow-[8px_8px_0px_rgba(81,49,28,1)]">
+            <div class="w-full h-80 relative overflow-hidden ornate-border p-2 bg-surface border-nazz-brown mb-4">
+              <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 filter sepia-[0.2]" src="tlf.PNG" alt="Modelado 3D Poses">
+            </div>
+            <h4 class="font-headline-md text-headline-md text-nazz-brown">Teléfono antiguo</h4>
+            <p class="text-xs text-neutral-600 font-label-caps mt-1">Diseño y render</p>
+          </div>
+
+          <div class="bg-surface-container-lowest p-6 ornate-border-inner shadow-[8px_8px_0px_rgba(81,49,28,1)]">
+            <div class="w-full h-80 relative overflow-hidden ornate-border p-2 bg-surface border-nazz-brown mb-4">
+              <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 filter sepia-[0.2]" src="radio.PNG" alt="Modelado 3D Poses">
+            </div>
+            <h4 class="font-headline-md text-headline-md text-nazz-brown">Radio antigua</h4>
+            <p class="text-xs text-neutral-600 font-label-caps mt-1">Diseño y render</p>
+          </div>
+
+          <div class="bg-surface-container-lowest p-6 ornate-border-inner shadow-[8px_8px_0px_rgba(81,49,28,1)]">
+            <div class="w-full h-80 relative overflow-hidden ornate-border p-2 bg-surface border-nazz-brown mb-4">
+              <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 filter sepia-[0.2]" src="poses.png" alt="Modelado 3D Poses">
+            </div>
+            <h4 class="font-headline-md text-headline-md text-nazz-brown">Poses en movimiento</h4>
+            <p class="text-xs text-neutral-600 font-label-caps mt-1">Composición poses en acción (Soporta video)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. SITIOS WEB (UX/UI - Cajas más amplias) -->
+      <section id="sitios-web" class="max-w-6xl mx-auto px-6 py-16 relative z-10 scroll-mt-28 border-t border-nazz-brown/10">
+        <div class="text-center mb-12">
+          <h3 class="font-bold text-3xl md:text-4xl text-nazz-brown tracking-wide">05. Sitios Web (UX/UI)</h3>
+          <div class="w-16 h-1 bg-nazz-gold mx-auto mt-3"></div>
+          <p class="text-sm text-neutral-600 mt-2 font-label-caps">Exploración interactiva en vivo</p>
+        </div>
+
+<article class="bg-surface-container-lowest p-8 flex flex-col relative group ornate-border-inner shadow-[10px_10px_0px_rgba(81,49,28,1)]">
+          <div class="tape-strip w-24 h-6 -top-2 left-1/2 -translate-x-1/2"></div>
+          
+          <!-- Contenedor ampliado -->
+          <div class="w-full h-[650px] mb-6 relative overflow-y-scroll ornate-border p-2 bg-surface border-nazz-brown shadow-inner">
+            <iframe
+              src="https://brandbarcamisolano.netlify.app/"
+              title="Vista previa interactiva del sitio web"
+              class="w-full h-[900px] border-0 filter sepia-[0.1]"
+              loading="lazy"
+            ></iframe>
+          </div>
+
+          <div class="flex justify-between items-end mt-2">
+            <div class="w-full pr-4">
+              <span class="font-label-caps text-label-caps text-nazz-gold mb-2 block flex items-center gap-1">
+                <span class="material-symbols-outlined text-sm">desktop_windows</span>
+                Desarrollo UX/UI &amp; Web Design
+              </span>
+              <h2 class="font-headline-md text-headline-md text-nazz-brown group-hover:text-nazz-gold transition-colors text-2xl">
+                Brand Bar by Cami Solano
+              </h2>
+            </div>
+            <a href="https://brandbarcamisolano.netlify.app/" target="_blank" class="px-4 py-2 bg-nazz-gold text-white text-xs font-label-caps rounded hover:bg-nazz-brown transition-colors flex items-center gap-1 shrink-0">
+              Ver completo <span class="material-symbols-outlined text-sm">open_in_new</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="bg-surface-container-lowest p-8 flex flex-col relative group ornate-border-inner shadow-[10px_10px_0px_rgba(81,49,28,1)]">
+          <div class="tape-strip w-24 h-6 -top-2 left-1/2 -translate-x-1/2"></div>
+          
+          <!-- Contenedor ampliado -->
+          <div class="w-full h-[650px] mb-6 relative overflow-y-scroll ornate-border p-2 bg-surface border-nazz-brown shadow-inner">
+            <iframe
+              src="https://elclubcamisolano.netlify.app//"
+              title="Vista previa interactiva del sitio web"
+              class="w-full h-[900px] border-0 filter sepia-[0.1]"
+              loading="lazy"
+            ></iframe>
+          </div>
+
+          <div class="flex justify-between items-end mt-2">
+            <div class="w-full pr-4">
+              <span class="font-label-caps text-label-caps text-nazz-gold mb-2 block flex items-center gap-1">
+                <span class="material-symbols-outlined text-sm">desktop_windows</span>
+                Desarrollo UX/UI &amp; Web Design
+              </span>
+              <h2 class="font-headline-md text-headline-md text-nazz-brown group-hover:text-nazz-gold transition-colors text-2xl">
+                El Club by Cami Solano
+              </h2>
+            </div>
+            <a href="https://elclubcamisolano.netlify.app/" target="_blank" class="px-4 py-2 bg-nazz-gold text-white text-xs font-label-caps rounded hover:bg-nazz-brown transition-colors flex items-center gap-1 shrink-0">
+              Ver completo <span class="material-symbols-outlined text-sm">open_in_new</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="bg-surface-container-lowest p-8 flex flex-col relative group ornate-border-inner shadow-[10px_10px_0px_rgba(81,49,28,1)]">
+          <div class="tape-strip w-24 h-6 -top-2 left-1/2 -translate-x-1/2"></div>
+          
+          <!-- Contenedor ampliado -->
+          <div class="w-full h-[650px] mb-6 relative overflow-y-scroll ornate-border p-2 bg-surface border-nazz-brown shadow-inner">
+            <iframe
+              src="https://bowlss.netlify.app/"
+              title="Vista previa interactiva del sitio web"
+              class="w-full h-[900px] border-0 filter sepia-[0.1]"
+              loading="lazy"
+            ></iframe>
+          </div>
+
+          <div class="flex justify-between items-end mt-2">
+            <div class="w-full pr-4">
+              <span class="font-label-caps text-label-caps text-nazz-gold mb-2 block flex items-center gap-1">
+                <span class="material-symbols-outlined text-sm">desktop_windows</span>
+                Desarrollo UX/UI &amp; Web Design
+              </span>
+              <h2 class="font-headline-md text-headline-md text-nazz-brown group-hover:text-nazz-gold transition-colors text-2xl">
+                Bowlss By Cami Solano
+              </h2>
+            </div>
+            <a href="https://bowlss.netlify.app/" target="_blank" class="px-4 py-2 bg-nazz-gold text-white text-xs font-label-caps rounded hover:bg-nazz-brown transition-colors flex items-center gap-1 shrink-0">
+              Ver completo <span class="material-symbols-outlined text-sm">open_in_new</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="bg-surface-container-lowest p-8 flex flex-col relative group ornate-border-inner shadow-[10px_10px_0px_rgba(81,49,28,1)]">
+          <div class="tape-strip w-24 h-6 -top-2 left-1/2 -translate-x-1/2"></div>
+          
+          <!-- Contenedor ampliado -->
+          <div class="w-full h-[650px] mb-6 relative overflow-y-scroll ornate-border p-2 bg-surface border-nazz-brown shadow-inner">
+            <iframe
+              src="https://caminazz-solano.github.io/camisolano3/"
+              title="Vista previa interactiva del sitio web"
+              class="w-full h-[900px] border-0 filter sepia-[0.1]"
+              loading="lazy"
+            ></iframe>
+          </div>
+
+          <div class="flex justify-between items-end mt-2">
+            <div class="w-full pr-4">
+              <span class="font-label-caps text-label-caps text-nazz-gold mb-2 block flex items-center gap-1">
+                <span class="material-symbols-outlined text-sm">desktop_windows</span>
+                Desarrollo UX/UI &amp; Web Design
+              </span>
+              <h2 class="font-headline-md text-headline-md text-nazz-brown group-hover:text-nazz-gold transition-colors text-2xl">
+                Roll Sushi- 寿司ロール by Cami Solano
+              </h2>
+            </div>
+            <a href="https://caminazz-solano.github.io/camisolano3/" target="_blank" class="px-4 py-2 bg-nazz-gold text-white text-xs font-label-caps rounded hover:bg-nazz-brown transition-colors flex items-center gap-1 shrink-0">
+              Ver completo <span class="material-symbols-outlined text-sm">open_in_new</span>
+            </a>
+          </div>
+        </article>
+
+      </section>
+
+<!-- 06. EDITORIAL -->
+      <section id="editorial" class="max-w-6xl mx-auto px-6 py-16 relative z-10 scroll-mt-28 border-t border-nazz-brown/10">
+        <div class="text-center mb-12">
+          <h3 class="font-bold text-3xl md:text-4xl text-nazz-brown tracking-wide">06. Editorial</h3>
+          <div class="w-16 h-1 bg-nazz-gold mx-auto mt-3"></div>
+          <p class="text-sm text-neutral-600 mt-2 font-label-caps">Diagramación de publicaciones, dípticos y piezas editoriales</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <div class="bg-white p-4 pb-6 shadow-xl border border-nazz-brown/15 rotate-[-1deg]">
+            <div class="w-full h-80 overflow-hidden bg-neutral-100">
+              <img src="diptico.jpg" alt="Díptico editorial" class="w-full h-full object-cover">
+            </div>
+            <div class="mt-4 text-center">
+              <h4 class="font-bold text-lg text-nazz-brown">Díptico</h4>
+              <p class="text-xs text-neutral-600 font-label-caps mt-1">Diagramación de dípticos y afiches</p>
+            </div>
+          </div>
+
+          <div class="bg-white p-4 pb-6 shadow-xl border border-nazz-brown/15 rotate-[1deg]">
+            <div class="w-full h-80 overflow-hidden bg-neutral-100">
+              <img src="Mockup Tablero.jpeg" alt="Juego de Mesa" class="w-full h-full object-cover">
+            </div>
+            <div class="mt-4 text-center">
+              <h4 class="font-bold text-lg text-nazz-brown">Juego de Mesa</h4>
+              <p class="text-xs text-neutral-600 font-label-caps mt-1">Juego de mesa interactivo</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07. POSTERS -->
+      <section id="posters" class="max-w-6xl mx-auto px-6 py-16 relative z-10 scroll-mt-28 border-t border-nazz-brown/10">
+        <div class="text-center mb-12">
+          <h3 class="font-bold text-3xl md:text-4xl text-nazz-brown tracking-wide">07. Posters</h3>
+          <div class="w-16 h-1 bg-nazz-gold mx-auto mt-3"></div>
+          <p class="text-sm text-neutral-600 mt-2 font-label-caps">Carteles tipográficos y conceptuales impresos</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div class="bg-white p-4 pb-6 shadow-xl border border-nazz-brown/15 rotate-[-1deg]">
+            <div class="w-full h-[450px] overflow-hidden bg-neutral-100">
+              <img src="bicebe1.jpg" alt="Poster Ciclo de la Tierra" class="w-full h-full object-cover">
+            </div>
+            <div class="mt-4 text-center">
+              <h4 class="font-bold text-lg text-nazz-brown">Exclusiva no Excesiva.</h4>
+              <p class="text-xs text-neutral-600 font-label-caps mt-1">Segunda Vida de Objetos - Bicebe 2025</p>
+            </div>
+          </div>
+
+          <div class="bg-white p-4 pb-6 shadow-xl border border-nazz-brown/15 rotate-[1deg]">
+            <div class="w-full h-[450px] overflow-hidden bg-neutral-100">
+              <img src="cartel1.jpg" alt="Poster Botánico" class="w-full h-full object-cover">
+            </div>
+            <div class="mt-4 text-center">
+              <h4 class="font-bold text-lg text-nazz-brown">Raíces y Esencias</h4>
+              <p class="text-xs text-neutral-600 font-label-caps mt-1">Cartel tipográfico minimalista</p>
+            </div>
+          </div>
+
+          <div class="bg-white p-4 pb-6 shadow-xl border border-nazz-brown/15 rotate-[-1deg]">
+            <div class="w-full h-[450px] overflow-hidden bg-neutral-100">
+              <img src="cartel 3.jpg" alt="Poster Adicional" class="w-full h-full object-cover">
+            </div>
+            <div class="mt-4 text-center">
+              <h4 class="font-bold text-lg text-nazz-brown">Todos Santos</h4>
+              <p class="text-xs text-neutral-600 font-label-caps mt-1">Cartel analógico</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Outro Block: Gracias por ver -->
+      <section
+        class="mt-32 pt-16 border-t-2 border-dashed border-nazz-brown/50 text-center relative bg-surface-container-lowest p-12 overflow-hidden mx-auto max-w-4xl shadow-[8px_8px_0px_rgba(81,49,28,1)] border-2 border-nazz-brown z-10"
+      >
+        <span class="material-symbols-outlined absolute top-6 left-6 text-nazz-gold" style="font-variation-settings: &quot;FILL&quot; 1">spa</span>
+        <span class="material-symbols-outlined absolute top-6 right-6 text-nazz-gold" style="font-variation-settings: &quot;FILL&quot; 1">spa</span>
+        <span class="material-symbols-outlined absolute bottom-6 left-6 text-nazz-gold" style="font-variation-settings: &quot;FILL&quot; 1">spa</span>
+        <span class="material-symbols-outlined absolute bottom-6 right-6 text-nazz-gold" style="font-variation-settings: &quot;FILL&quot; 1">spa</span>
+        
+        <div class="ornate-border p-10 bg-surface border-nazz-brown relative">
+          <div class="tape-strip w-32 h-8 -top-4 left-1/2 -translate-x-1/2"></div>
+          <div class="flex justify-center mb-6">
+            <span class="material-symbols-outlined text-nazz-gold text-5xl" style="font-variation-settings: &quot;FILL&quot; 1">local_florist</span>
+          </div>
+          <h2 class="font-display-decorative text-[56px] md:text-[72px] text-nazz-brown leading-none mb-6 drop-shadow-sm">
+            GRACIAS POR VER
+          </h2>
+          <p class="font-body-md text-on-surface-variant max-w-md mx-auto mb-10 relative z-10 text-lg">
+            ¿Interesado en colaborar? Me encantaría escuchar sobre tu próximo proyecto.
+          </p>
+          <div>
+            <a
+              href="contacto.html"
+              class="px-10 py-4 bg-nazz-gold text-white font-label-caps text-label-caps rounded-sm hover:bg-nazz-brown transition-colors border-2 border-nazz-brown shadow-[4px_4px_0px_rgba(81,49,28,1)] hover:shadow-none hover:translate-y-1 hover:translate-x-1 inline-flex items-center justify-center gap-2 mx-auto"
+            >
+              <span class="material-symbols-outlined text-lg">mail</span>
+              HABLEMOS
+            </a>
+          </div>
+          <div class="mt-8">
+            <span class="font-handwriting text-3xl text-nazz-brown/70 rotate-[-5deg] inline-block">Con cariño, nazz</span>
+          </div>
+        </div>
+      </section>    
+    </main>
+
+
+
+    <!-- Footer compacto (sin espacios excesivos) -->
+    <footer
+      class="w-full bg-[#e2d7ac]/30 border-t border-[#51311c]/10 relative z-10 overflow-hidden"
+    >
+      <!-- Scrapbook footer decorations -->
+      <img
+        alt="Botanical Decoration"
+        class="absolute -left-12 bottom-0 w-40 h-auto opacity-20 pointer-events-none -rotate-12 mix-blend-multiply"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEncx4XtSyAAzPsv0YYDaItynbfohNWmXifAK5qyMwqLACQaq8brbTF67VH8YTHMQeO5od2tN3MgJf2kSXHA8kqM1wVlGolVdDBJQpqmBDuauS845tYYyhsxLMCfaLJR-i-ZzkvYWrpygCOhqnu1Bz9fCjgv4VkpQGUZweIXNQb237ZE87m9WLxEXabujPW6OUDi1DF1RVDmC-87HD8r70rLXuKKv8972IOhVWNOO_RAWvZ3nNtAqwuPAl4FDfWFn6Yg"
+      />
+
+      <img
+        alt="Botanical Key Decoration"
+        class="absolute right-0 top-0 w-32 h-auto opacity-15 pointer-events-none rotate-45 mix-blend-multiply"
+        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOrgHXv66qIev7HTW_owetlG6_O0b9cLVZXNGXEaZ4kQgplrepfnqDXwseHfpcQZpGKWvYr-3uzjj4DfEH0YTyiT7ZbcTvWR2EdrTAvSQebszwyflq-bRl-0e_1tl6mfSFKwqYWEpfXpi66KrN4AvzJzp5h8kNoK8lIicEsf3JbspI3Y3n4fOBJccbGCHIiVMZ8-83ZCiK33DJZ1s_UbdToseIF2TVDBsmbxOw_uTxO-30vneJcaUx2DtyAcBIZlRAhw"
+      />
+
+      <div
+        class="max-w-[1200px] mx-auto px-margin-mobile md:px-margin-desktop py-6 md:py-8 relative z-10"
+      >
+
+        <!-- Main footer message -->
+        <div class="max-w-3xl mx-auto text-center">
+
+          <span
+            class="material-symbols-outlined text-[#ac8303] text-2xl mb-1 animate-float"
+          >
+            auto_awesome
+          </span>
+
+          <p
+            class="font-label-caps tracking-[0.25em] text-[10px] text-[#ac8303] mb-2"
+          >
+            DISEÑO · CREATIVIDAD · HISTORIAS
+          </p>
+
+          <p
+            class="font-body-md text-[#51311c]/80 max-w-xl mx-auto leading-relaxed mb-3 text-sm"
+          >
+            Cada proyecto es una oportunidad para transformar ideas en algo
+            visual, auténtico y especial. Si tienes una idea en mente,
+            me encantará conocerla y crear algo juntos.
+          </p>
+
+          <!-- Contact button -->
+          <a
+            href="contacto.html"
+            class="inline-flex items-center gap-2 bg-[#ac8303] text-white font-label-caps tracking-widest px-5 py-2 rounded-xl paper-border hover:bg-[#51311c] transition-all duration-300 shadow-sm text-xs"
+          >
+            HABLEMOS
+            <span class="material-symbols-outlined text-sm">
+              arrow_forward
+            </span>
+          </a>
+        </div>
+
+        <!-- Decorative divider -->
+        <div class="flex items-center justify-center gap-3 my-4">
+          <span class="w-12 md:w-20 h-px bg-[#ac8303]/40"></span>
+
+          <span class="material-symbols-outlined text-[#ac8303] text-base">
+            star
+          </span>
+
+          <span class="w-12 md:w-20 h-px bg-[#ac8303]/40"></span>
+        </div>
+
+        <!-- Bottom information -->
+        <div
+          class="flex flex-col md:flex-row justify-between items-center gap-3"
+        >
+
+          <!-- Name -->
+          <div class="text-center md:text-left">
+            <div
+              class="font-display-decorative text-xl text-[#51311c] tracking-widest"
+            >
+              CAMI SOLANO
+            </div>
+
+            <p
+              class="font-label-caps text-[9px] tracking-widest text-[#51311c]/60 mt-0.5"
+            >
+              Diseñadora Gráfica · Producción Crossmedia
+            </p>
+          </div>
+
+          <!-- Small phrase -->
+          <div
+            class="text-center font-body-md italic text-[#51311c]/70 text-xs"
+          >
+            "Diseñar también es una forma de contar quiénes somos."
+          </div>
+
+          <!-- Contact -->
+          <div class="text-center md:text-right">
+            <p
+              class="font-label-caps text-[9px] tracking-widest text-[#ac8303] mb-0.5"
+            >
+              ¿Tienes un proyecto?
+            </p>
+
+            <a
+              href="contacto.html"
+              class="font-label-caps text-xs text-[#51311c] hover:text-[#ac8303] transition-colors"
+            >
+              CONTACTAR →
+            </a>
+          </div>
+        </div>
+
+        <!-- Copyright -->
+        <div
+          class="border-t border-[#51311c]/15 mt-4 pt-3 text-center"
+        >
+          <p
+            class="font-label-caps text-[9px] tracking-widest text-[#51311c]/60"
+          >
+            © 2026 Cami Solano · Todos los derechos reservados
+          </p>
+
+          <p
+            class="font-label-caps text-[8px] tracking-[0.2em] text-[#51311c]/40 mt-0.5"
+          >
+            HECHO CON CREATIVIDAD Y UN POQUITO DE CAFÉ ☕
+          </p>
+        </div>
+
+      </div>
+    </footer>
+  </body>
+</html>

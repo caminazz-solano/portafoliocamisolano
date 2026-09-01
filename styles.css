@@ -1,0 +1,579 @@
+/* ==========================================================
+   ESTILOS GLOBALES Y COMPARTIDOS
+   ========================================================== */
+html { 
+  scroll-behavior: smooth; 
+}
+
+body { 
+  margin: 0; 
+  min-width: 320px; 
+  min-height: max(884px, 100dvh);
+  background-color: #f8f0e5; 
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+  overflow-x: hidden;
+}
+
+img { 
+  max-width: 100%; 
+  height: auto;
+}
+
+img[alt=""] { 
+  pointer-events: none; 
+}
+
+/* ==========================================================
+   FORMAS, BORDES Y DECORACIONES SCRAPBOOK
+   ========================================================== */
+.organic-shape {
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+
+.organic-shape-2 {
+  border-radius: 40% 60% 70% 30% / 50% 40% 60% 50%;
+}
+
+.organic-border { 
+  border: 1px solid #e2d7ac; 
+  border-radius: 2px 2px 8px 2px / 2px 8px 2px 2px;
+}
+
+.sticker-shadow {
+  box-shadow: 2px 6px 15px rgba(0, 0, 0, 0.15), 0px 2px 4px rgba(0,0,0,0.05);
+}
+
+.paper-edge {
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.paper-border {
+  border: 2px solid #807663;
+  border-radius: 4px;
+}
+
+.postcard-border {
+  border: 12px solid #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05), inset 0 0 0 1px #e2d7ac;
+  background-color: #e2d7ac;
+}
+
+.stamp-border {
+  border: 2px dashed #807663;
+  border-radius: 50%;
+}
+
+.stamp-edge {
+  mask-image: radial-gradient(circle at 4px 4px, transparent 4px, black 5px);
+  mask-size: 16px 16px;
+  mask-position: -4px -4px;
+}
+
+.ornate-border {
+  border: 2px solid #51311c;
+  padding: 4px;
+  position: relative;
+  background-color: #fff8f1;
+}
+
+.ornate-border::before {
+  content: '';
+  position: absolute;
+  top: 4px; left: 4px; right: 4px; bottom: 4px;
+  border: 1px solid #51311c;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.ornate-border-inner {
+  border: 1px solid #51311c;
+}
+
+.floating-shadow { 
+  box-shadow: 4px 4px 0px rgba(81, 49, 28, 1); 
+}
+
+.sticker-rotate-1 { transform: rotate(-5deg); }
+.sticker-rotate-2 { transform: rotate(8deg); }
+.sticker-rotate-3 { transform: rotate(-12deg); }
+.sticker-rotate-4 { transform: rotate(5deg); }
+
+.wiggle-hover:hover {
+  transform: rotate(3deg) scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.botanical-accent {
+  position: absolute;
+  opacity: 0.15;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.star-element {
+  position: absolute;
+  color: #745800;
+  opacity: 0.6;
+}
+
+.portafolio-img {
+  max-width: none;
+}
+
+/* ==========================================================
+   CINTAS Y TEXTURAS DE PAPEL (TAPE)
+   ========================================================== */
+.tape-strip {
+  position: absolute;
+  background-color: rgba(233, 225, 215, 0.9);
+  box-shadow: 0 1px 3px rgba(81, 49, 28,0.2);
+  backdrop-filter: blur(2px);
+  z-index: 25;
+  transform: rotate(-3deg);
+}
+
+.tape-strip::after {
+  content: '';
+  position: absolute;
+  left: -5px; right: -5px; top: 0; bottom: 0;
+  background-image: linear-gradient(90deg, 
+      transparent 0%, 
+      rgba(255,255,255,0.2) 20%, 
+      transparent 40%, 
+      transparent 60%, 
+      rgba(255,255,255,0.2) 80%, 
+      transparent 100%);
+  border-left: 2px dashed rgba(255,255,255,0.4);
+  border-right: 2px dashed rgba(255,255,255,0.4);
+}
+
+.torn-edge {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 5px), 98% 100%, 96% calc(100% - 3px), 94% 100%, 92% calc(100% - 5px), 90% 100%, 88% calc(100% - 3px), 86% 100%, 84% calc(100% - 5px), 82% 100%, 80% calc(100% - 3px), 78% 100%, 76% calc(100% - 5px), 74% 100%, 72% calc(100% - 3px), 70% 100%, 68% calc(100% - 5px), 66% 100%, 64% calc(100% - 3px), 62% 100%, 60% calc(100% - 5px), 58% 100%, 56% calc(100% - 3px), 54% 100%, 52% calc(100% - 5px), 50% 100%, 48% calc(100% - 3px), 46% 100%, 44% calc(100% - 5px), 42% 100%, 40% calc(100% - 3px), 38% 100%, 36% calc(100% - 5px), 34% 100%, 32% calc(100% - 3px), 30% 100%, 28% calc(100% - 5px), 26% 100%, 24% calc(100% - 3px), 22% 100%, 20% calc(100% - 5px), 18% 100%, 16% calc(100% - 3px), 14% 100%, 12% calc(100% - 5px), 10% 100%, 8% calc(100% - 3px), 6% 100%, 4% calc(100% - 5px), 2% 100%, 0 calc(100% - 3px));
+}
+
+/* ==========================================================
+   ANIMACIONES
+   ========================================================== */
+@keyframes float {
+  0% { transform: translateY(0px) rotate(var(--rotation, 0deg)); }
+  50% { transform: translateY(-10px) rotate(calc(var(--rotation, 0deg) + 2deg)); }
+  100% { transform: translateY(0px) rotate(var(--rotation, 0deg)); }
+}
+
+.floating-element {
+  animation: float 6s ease-in-out infinite;
+}
+
+.floating-element-delayed {
+  animation: float 7s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 7s ease-in-out infinite 2s;
+}
+
+@keyframes wobbleSlow {
+  0%, 100% { transform: rotate(0deg) translateY(0px); }
+  50% { transform: rotate(1deg) translateY(-8px); }
+}
+
+.animate-wobble-slow {
+  animation: wobbleSlow 4s ease-in-out infinite;
+}
+
+@keyframes fillBar {
+  from { width: 0; }
+  to { width: var(--target-width, 100%); }
+}
+
+.animated-bar {
+  height: 4px;
+  background-color: #ac8303;
+  border-radius: 2px;
+  width: 0;
+  transition: width 1.5s ease-out;
+}
+
+.animated-bar.fill {
+  width: var(--target-width, 100%);
+}
+
+.progress-bar {
+  width: 0;
+  transition: width 1.5s ease-out;
+}
+
+.progress-bar.is-visible {
+  width: var(--fill-width, 100%);
+}
+
+.skill-bar-fill {
+  width: 0;
+  transition: width 1.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes float-interactive {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.hover-float-wrapper:hover {
+  animation: float-interactive 3s ease-in-out infinite;
+}
+
+.reveal-text {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal-text.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.parallax {
+  transition: transform 0.1s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in-form > div {
+  opacity: 0;
+  animation: fadeIn 0.8s ease-out forwards;
+}
+.fade-in-form > div:nth-child(1) { animation-delay: 0.2s; }
+.fade-in-form > div:nth-child(2) { animation-delay: 0.4s; }
+.fade-in-form > div:nth-child(3) { animation-delay: 0.6s; }
+.fade-in-form > div:nth-child(4) { animation-delay: 0.8s; }
+
+/* ==========================================================
+   CUSTOM SCROLLBAR
+   ========================================================== */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #fbf2e7; }
+::-webkit-scrollbar-thumb { background: #d2c5af; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #807663; }
+
+/* ==========================================================
+   AJUSTES RESPONSIVOS Y DE BORDES (MÓVILES <= 640px)
+   ========================================================== */
+@media (min-width: 768px) {
+  section .absolute[class*="left-"] {
+    left: calc(10% + 2rem) !important;
+  }
+  
+
+}
+
+.floating-element, .floating-element-delayed {
+  max-width: 25vw;
+  max-height: 25vh;
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  header {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+  }
+
+  main {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+  }
+}
+
+@media (max-width: 640px) {
+  header {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    flex-direction: column;
+    align-items: center !important;
+    gap: 0.3rem;
+  }
+
+  header img {
+    height: 2.8rem !important;
+    width: auto;
+  }
+
+  header nav {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center !important;
+    gap: 0.25rem !important;
+  }
+
+  header nav a {
+    font-size: 0.6rem;
+    padding: 0.2rem 0.35rem !important;
+    white-space: nowrap;
+  }
+
+  main {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+    overflow-x: hidden !important;
+  }
+
+  section {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+  }
+
+  section .relative.inline-flex {
+    max-width: 100% !important;
+    overflow: visible;
+  }
+
+  section img[alt*="Portafolio"] {
+    width: 100% !important;
+    max-width: 340px !important;
+    height: auto !important;
+  }
+
+  footer {
+    margin-top: 2rem !important;
+  }
+
+  footer > div {
+    padding: 2rem 1rem !important;
+  }
+
+  footer .font-body-lg {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  footer .font-display-decorative {
+    font-size: 1.5rem;
+  }
+
+  footer img:first-child {
+    width: 6rem;
+    left: -2rem;
+  }
+
+  footer img:nth-child(2) {
+    width: 5rem;
+    right: -1rem;
+  }
+
+  footer .tracking-widest {
+    letter-spacing: 0.12em;
+  }
+}
+
+/* ==========================================================
+   CONTACTO Y POSTCARD EN MÓVIL (< 767px)
+   ========================================================== */
+@media (max-width: 767px) {
+  main section {
+    gap: 2rem !important;
+  }
+
+  main section h1 {
+    font-size: 2.7rem;
+    line-height: 1;
+  }
+
+  main section a[href^="mailto"] {
+    overflow-wrap: anywhere;
+  }
+
+  .postcard-border {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding: 1.5rem 1rem !important;
+    border-width: 8px !important;
+    transform: rotate(0deg) !important;
+  }
+
+  .postcard-border:hover {
+    transform: rotate(0deg) !important;
+  }
+
+  .postcard-border form {
+    padding-right: 0 !important;
+    gap: 1.5rem !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .postcard-border input, 
+  .postcard-border textarea {
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .postcard-border > div.absolute.right-8,
+  .postcard-border > div.absolute.right-10 {
+    display: none;
+  }
+
+  .postcard-border > div.absolute.top-4 {
+    width: 4rem;
+    height: 4.75rem;
+    right: 0.5rem;
+  }
+
+  .postcard-border > div.absolute.top-8 {
+    width: 3rem;
+    height: 4rem;
+    right: 3.5rem;
+  }
+}
+
+/* ==========================================================
+   TELÉFONOS MUY PEQUEÑOS (<= 380px)
+   ========================================================== */
+@media (max-width: 380px) {
+  header img {
+    height: 2.5rem !important;
+  }
+
+  header nav a {
+    font-size: 0.55rem;
+  }
+
+  main section h1 {
+    font-size: 2.3rem;
+  }
+
+  .postcard-border {
+    padding: 1rem 0.5rem !important;
+    border-width: 4px !important;
+  }
+}
+
+/* ==========================================================
+   CORRECCIÓN PARA QUE LOS STICKERS NO TAPEN NADA
+   ========================================================== */
+
+/* 1. Desactiva la interacción del mouse en todos los elementos decorativos flotantes */
+.floating-element, 
+.floating-element-delayed, 
+.animate-float, 
+.animate-float-delayed, 
+.botanical-accent, 
+.star-element {
+  pointer-events: none !important;
+}
+
+/* 2. Asegura que los contenedores de texto e inputs estén siempre por encima de los stickers */
+section, 
+header, 
+footer, 
+form, 
+nav {
+  position: relative;
+  z-index: 10;
+}
+
+/* 3. Control estricto de capas para los elementos flotantes decorativos */
+.floating-element, 
+.floating-element-delayed, 
+.botanical-accent {
+  z-index: 1 !important;
+}
+
+/* 4. Excepción crítica: El formulario de contacto y sus elementos deben ser accesibles */
+.postcard-border, 
+.postcard-border form, 
+.postcard-border input, 
+.postcard-border textarea, 
+.postcard-border button {
+  position: relative;
+  z-index: 20 !important;
+  pointer-events: auto !important;
+}
+
+@media (max-width: 640px) {
+  /* Evita que cualquier elemento cause desbordamiento horizontal global */
+  body, html {
+    overflow-x: hidden !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* Asegura que el footer y sus contenedores internos se adapten al 100% de la pantalla */
+  footer {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+
+  footer .max-w-\[1200px\] {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    box-sizing: border-box !important;
+  }
+
+  /* Oculta o adapta elementos decorativos absolutos laterales que ensanchan la pantalla en móviles */
+  footer img.absolute {
+    display: none !important;
+  }
+}
+
+/* ==========================================================
+   FIX SOLO INDEX.HTML EN CELULAR
+   ========================================================== */
+
+@media (max-width: 640px) {
+
+  /* Solo el main del INDEX */
+  body:has(main > section:first-child) main {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  /* Hero ocupa todo el ancho sin bordes laterales */
+  body:has(main > section:first-child) main > section:first-child {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin-left: calc(50% - 50vw) !important;
+    margin-right: calc(50% - 50vw) !important;
+  }
+
+  /* El contenido interno sí conserva espacio */
+  body:has(main > section:first-child) main > section:first-child > div {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}/* ==========================================================
+   RESPONSIVE SOLO INDEX - CELULAR
+   ========================================================== */
+
+@media (max-width: 640px) {
+
+  /* Quita el padding lateral que genera los bordes */
+  .index-page main {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  /* Hero completamente de borde a borde */
+  .index-page main > section:first-child {
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  /* Espacio interno para el contenido */
+  .index-page main > section:first-child > div {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
